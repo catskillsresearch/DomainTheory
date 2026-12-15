@@ -1,5 +1,5 @@
 [![Lean 4](https://img.shields.io/github/actions/workflow/status/catskillsresearch/DomainTheory/build.yml?label=Lean%204)](https://github.com/catskillsresearch/DomainTheory/actions/workflows/build.yml)
-[![Palomar](https://img.shields.io/badge/Palomar-2026--11--12--000010-0f766e.svg)](https://palomar-registry.org/entry?id=PALOMAR-2026-11-12-000010&version=1)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-11-12-000010.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000010)
 [![Zenodo 24848455](https://img.shields.io/badge/Zenodo-24848455-0f766e.svg)](https://zenodo.org/records/24848455)
 [![HAL.science hal-05895834v1](https://img.shields.io/badge/HAL.science-hal--05895834v1-0f766e.svg)](https://hal.science/hal-05895834) 
 
